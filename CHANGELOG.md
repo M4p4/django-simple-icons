@@ -1,5 +1,9 @@
 # Changelog
 
+## 16.39.0 (2026-11-30)
+
+- Bundled Simple Icons 16.39.0 (3,476 icons).
+
 ## 16.38.1 (2026-11-22)
 
 - Bundled Simple Icons 16.38.1 (3,472 icons).
